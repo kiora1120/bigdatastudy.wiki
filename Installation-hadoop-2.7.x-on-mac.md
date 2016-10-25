@@ -9,3 +9,9 @@ http://brew.sh
 maybe you can installed hadoop on your mac following as below link but you should changed hadoop version that brew taken installation hadoop version 
 
 http://withsmilo.github.io/bigdata/2016/06/01/setup-hadoop-2.7.2-on-osx/
+
+
+# 3. Basic Web Interfaces
+* Resource Manager: http://localhost:50070
+* JobTracker: http://localhost:8088
+* Specific Node Information: http://localhost:8042
