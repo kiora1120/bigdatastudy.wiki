@@ -12,9 +12,9 @@ http://withsmilo.github.io/bigdata/2016/06/01/setup-hadoop-2.7.2-on-osx/
 
 
 # 3. Basic Web Interfaces
-* Resource Manager: http://localhost:50070
-* JobTracker: http://localhost:8088
-* Specific Node Information: http://localhost:8042
+* Resource Manager: [http://localhost:50070](http://localhost:50070)
+* JobTracker: [http://localhost:8088](http://localhost:8088)
+* Specific Node Information: [http://localhost:8042](http://localhost:8042)
 
 # 4. Simple Test
 ## 4.1 hdfs command test
