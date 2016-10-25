@@ -17,7 +17,7 @@ http://withsmilo.github.io/bigdata/2016/06/01/setup-hadoop-2.7.2-on-osx/
 * Specific Node Information: http://localhost:8042
 
 # 4. Simple Test
-## hdfs command test
+## 4.1 hdfs command test
 ### ls
 `hdfs dfs -ls /`
 
@@ -34,7 +34,7 @@ http://withsmilo.github.io/bigdata/2016/06/01/setup-hadoop-2.7.2-on-osx/
 ### cat
 `hdfs dfs -cat /README.txt`
 
-## WordCount MR Test
+## 4.2 WordCount MR Test
 ### Download MR sample jar
 https://www.dropbox.com/s/cyuah7lc31g0x3h/hadoop-mapreduce-examples-2.6.0.jar?dl=1
 ### Put a text file into HDFS
